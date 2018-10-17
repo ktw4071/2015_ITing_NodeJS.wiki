@@ -1,2 +1,2 @@
-**Node.js** + **MySQL **used for **ITing**
+**Node.js** + **MySQL** used for **ITing**
 
